@@ -1,28 +1,14 @@
-import { useState } from "react";
-import Headers from "./Navbar/Headers";
-import Footer from "./Footer/Footer";
-import Home from "./Home/Home";
-import "./App.css";
-import { Route, Routes } from "react-router-dom";
-import About from "./Home/About";
-import Contactus from "./Home/Contactus";
-import UserDashboard from "./Home/UserDashboard";
-import Githubpage from "./Home/Githubpage";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Welcome from "./pages/Welcome";
+import Search from "./pages/Search";
 
-function App() {
+export default function App() {
   return (
-    <>
-      <Headers />
+  
       <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/About" element={<About />} />
-        <Route path="/Contact" element={<Contactus />} />
-        <Route path="/user/:username" element={<UserDashboard />} />
-        <Route path="/github/:username" element={<Githubpage/>} />
+        <Route path="/" element={<Welcome />} />
+        <Route path="/search" element={<Search />} />
       </Routes>
-      <Footer />
-    </>
+   
   );
 }
-
-export default App;
